@@ -360,7 +360,7 @@ function App() {
               <p>PE Ratio (Forward): {selectedStockInfo.forwardPE ? selectedStockInfo.forwardPE.toFixed(2) : 'N/A'}</p>
               <p>ROE: {selectedStockInfo.returnOnEquity ? (selectedStockInfo.returnOnEquity * 100).toFixed(2) + '%' : 'N/A'}</p>
               <p>Earnings Growth: {selectedStockInfo.earningsGrowth ? (selectedStockInfo.earningsGrowth * 100).toFixed(2) + '%' : 'N/A'}</p>
-              <p>Dividend Yield: {selectedStockInfo.dividendYield ? (selectedStockInfo.dividendYield * 100).toFixed(2) + '%' : 'N/A'}</p>
+              <p>Dividend Yield: {selectedStockInfo.dividendYield ? (selectedStockInfo.dividendYield).toFixed(2) + '%' : 'N/A'}</p>
               <p>Beta: {selectedStockInfo.beta ? selectedStockInfo.beta.toFixed(2) : 'N/A'}</p>
               <p>Volume: {selectedStockInfo.volume ? selectedStockInfo.volume.toLocaleString() : 'N/A'}</p>
               <p>Average Volume: {selectedStockInfo.averageVolume ? selectedStockInfo.averageVolume.toLocaleString() : 'N/A'}</p>
